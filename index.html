@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ActionMemo26 — Legal &amp; Support</title>
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --card: #FFFFFF;
+      --ink: #18181B;
+      --muted: #52525B;
+      --red: #DC2626;
+      --border: rgba(24, 24, 27, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #18181B;
+        --card: #242429;
+        --ink: #FAFAFA;
+        --muted: #A1A1AA;
+        --border: rgba(255, 255, 255, 0.10);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 40px 20px;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 13px; font-weight: 600; color: var(--red);
+      background: rgba(220, 38, 38, 0.10);
+      padding: 6px 12px; border-radius: 999px;
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--red); }
+    h1 { font-size: 32px; margin: 16px 0 8px; letter-spacing: -0.02em; }
+    p.lead { color: var(--muted); margin: 0 0 28px; }
+    .cards { display: grid; gap: 14px; }
+    a.card {
+      display: block; text-decoration: none; color: inherit;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 20px 22px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    a.card:hover { transform: translateY(-1px); border-color: var(--red); }
+    a.card h2 { margin: 0 0 4px; font-size: 18px; }
+    a.card span { color: var(--muted); font-size: 14px; }
+    footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
+    footer a { color: var(--red); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="badge"><span class="dot"></span>100% On-Device · Zero Server</div>
+    <h1>ActionMemo26</h1>
+    <p class="lead">Offline Voice Recorder, Speech-to-Text &amp; Local SRT Subtitle Extractor for iOS 26.</p>
+    <div class="cards">
+      <a class="card" href="./privacy.html">
+        <h2>Privacy Policy / 隐私政策 / プライバシーポリシー</h2>
+        <span>Zero data collection, 100% local processing via Apple SpeechAnalyzer &amp; StoreKit 2.</span>
+      </a>
+      <a class="card" href="./support.html">
+        <h2>Support &amp; FAQ / 技术支持与常见问题 / サポート</h2>
+        <span>Offline speech pack setup, Action Button shortcut, restoring lifetime purchase &amp; contact.</span>
+      </a>
+    </div>
+    <footer>
+      Contact: <a href="mailto:hxperfect.star@gmail.com">hxperfect.star@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>

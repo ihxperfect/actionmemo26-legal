@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ActionMemo26 — Privacy Policy / 隐私政策</title>
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --card: #FFFFFF;
+      --ink: #18181B;
+      --muted: #52525B;
+      --red: #DC2626;
+      --green: #16A34A;
+      --border: rgba(24, 24, 27, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #18181B;
+        --card: #242429;
+        --ink: #FAFAFA;
+        --muted: #A1A1AA;
+        --border: rgba(255, 255, 255, 0.10);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", "Hiragino Sans", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      padding: 28px 18px 64px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 12px; margin-bottom: 24px;
+    }
+    .brand { font-weight: 700; font-size: 16px; display: flex; align-items: center; gap: 8px; }
+    .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--red); }
+    .lang-bar { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn {
+      border: 1px solid var(--border); background: var(--card); color: var(--muted);
+      padding: 5px 11px; border-radius: 999px; font-size: 13px; cursor: pointer; font-weight: 500;
+    }
+    .lang-btn.active { background: var(--red); color: #FFF; border-color: var(--red); }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 28px 26px;
+    }
+    .pill {
+      display: inline-block; font-size: 12px; font-weight: 700;
+      color: var(--green); background: rgba(22, 163, 74, 0.12);
+      padding: 4px 10px; border-radius: 999px; margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 13px; margin: 0 0 22px; }
+    h2 { font-size: 18px; margin: 24px 0 8px; }
+    p, li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    a { color: var(--red); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+    footer { margin-top: 24px; font-size: 13px; color: var(--muted); text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand"><span class="brand-dot"></span>ActionMemo26</div>
+      <div class="lang-bar" role="tablist">
+        <button class="lang-btn" data-lang="zh-Hans">简体中文</button>
+        <button class="lang-btn" data-lang="zh-Hant">繁體中文</button>
+        <button class="lang-btn" data-lang="en">English</button>
+        <button class="lang-btn" data-lang="ja">日本語</button>
+      </div>
+    </div>
+
+    <main class="card">
+      <article class="lang-section" id="lang-zh-Hans">
+        <span class="pill">100% 本地离线 · 零数据收集</span>
+        <h1>隐私政策</h1>
+        <p class="meta">适用应用：ActionMemo26（离线语音速记） · 生效日期：2026 年 12 月 19 日</p>
+        <p>ActionMemo26 是一款 100% 运行在您设备本地的离线语音速记与字幕提取工具。我们不运营任何后端服务器，不收集、不存储、不出售也不向任何第三方共享您的个人数据。</p>
+        <h2>1. 我们不收集任何个人数据</h2>
+        <ul>
+          <li>无需注册或登录账号，不收集姓名、邮箱、手机号、设备标识符（IDFA）或位置信息。</li>
+          <li>应用内不包含任何第三方统计分析、广告归因或崩溃追踪 SDK。</li>
+          <li>不接入任何云端大语言模型（LLM）或生成式 AI 服务。</li>
+        </ul>
+        <h2>2. 录音、文字稿与文件完全留在本地</h2>
+        <p>您的所有录音（M4A）、导入音视频提取的文本、时间轴分段、SRT/Markdown 导出文件与搜索索引均仅保存在设备的本地应用沙盒中。v1.0 版本不启用 iCloud/CloudKit 同步；仅当您主动点击分享、导出或备份时，文件才会按您的指令交给系统分享面板或「文件」应用。</p>
+        <h2>3. 系统权限与苹果端侧语音模型</h2>
+        <ul>
+          <li><strong>麦克风权限</strong>：仅在您主动开始实时语音速记时采集音频，全部音频只在设备端本地处理与保存，绝不上传。</li>
+          <li><strong>语音识别权限</strong>：仅用于调用 iOS 26 系统级设备端 <code>SpeechAnalyzer</code> / <code>SpeechTranscriber</code> 框架完成离线转写。首次启用某语种时，系统会按 Apple 官方 <code>AssetInventory</code> 机制下载一次性离线语音资产；安装完成后，在飞行模式下可 100% 离线运行。</li>
+        </ul>
+        <h2>4. 应用内购买</h2>
+        <p>一次性终身买断专业版完全通过 Apple 原生 StoreKit 2 在本地完成交易验签与权益恢复。我们无法访问您的支付方式、账单地址或 Apple 账号信息。</p>
+        <h2>5. 您的控制权与联系我们</h2>
+        <p>您随时可以在应用内删除单条速记或卸载应用以彻底清除全部本地数据。如对本隐私政策有任何疑问，请发邮件至：<a href="mailto:hxperfect.star@gmail.com">hxperfect.star@gmail.com</a>。</p>
+      </article>
+
+      <article class="lang-section" id="lang-zh-Hant">
+        <span class="pill">100% 本地離線 · 零資料收集</span>
+        <h1>隱私權政策</h1>
+        <p class="meta">適用應用：ActionMemo26（離線語音速記） · 生效日期：2026 年 12 月 19 日</p>
+        <p>ActionMemo26 是一款 100% 運行於您裝置本地的離線語音速記與字幕擷取工具。我們不營運任何後端伺服器，不收集、不儲存、不出售，也不會向任何第三方分享您的個人資料。</p>
+        <h2>1. 我們不收集任何個人資料</h2>
+        <ul>
+          <li>無需註冊或登入帳號，不收集姓名、電子郵件、電話、廣告識別碼（IDFA）或位置資訊。</li>
+          <li>應用內不含任何第三方統計分析、廣告追蹤或當機回報 SDK。</li>
+          <li>不串接任何雲端大型語言模型（LLM）或生成式 AI 服務。</li>
+        </ul>
+        <h2>2. 錄音、文字稿與檔案完全留在裝置端</h2>
+        <p>您的所有錄音（M4A）、匯入音視訊產生的轉寫稿、時間軸分段、SRT/Markdown 匯出檔與搜尋索引僅儲存於您裝置的本地沙盒中。v1.0 不啟用 iCloud/CloudKit 同步；唯有在您主動匯出或備份時，檔案才會交由系統分享選單處理。</p>
+        <h2>3. 系統權限與 Apple 裝置端語音模型</h2>
+        <ul>
+          <li><strong>麥克風權限</strong>：僅於您主動開始錄音時擷取音訊，全部音訊均於本地處理與保存，絕不上傳。</li>
+          <li><strong>語音辨識權限</strong>：僅用於呼叫 iOS 26 裝置端 <code>SpeechAnalyzer</code> / <code>SpeechTranscriber</code> 進行離線轉寫。首次啟用特定語種時，系統會依 Apple 官方 <code>AssetInventory</code> 機制下載一次性離線語音包，完成後於飛航模式下即可 100% 離線運作。</li>
+        </ul>
+        <h2>4. App 內購買</h2>
+        <p>一次性終身買斷專業版完全透過 Apple 原生 StoreKit 2 於本地完成驗證與回復購買。我們無法存取您的付款資訊或 Apple 帳號資料。</p>
+        <h2>5. 聯絡我們</h2>
+        <p>您可隨時刪除單筆速記或移除 App 以徹底清除所有本地資料。如有任何疑問，請聯絡：<a href="mailto:hxperfect.star@gmail.com">hxperfect.star@gmail.com</a>。</p>
+      </article>
+
+      <article class="lang-section" id="lang-en">
+        <span class="pill">100% On-Device · Zero Data Collection</span>
+        <h1>Privacy Policy</h1>
+        <p class="meta">App: ActionMemo26 (Offline Voice Note) · Effective Date: December 19, 2026</p>
+        <p>ActionMemo26 is a 100% on-device offline voice recorder, real-time transcriber, and local SRT subtitle extractor. We operate no backend servers and do not collect, store, sell, or share any personal data.</p>
+        <h2>1. Zero Data Collection</h2>
+        <ul>
+          <li>No account registration or sign-in is required. We never collect your name, email, phone number, device identifiers (IDFA), or location.</li>
+          <li>No third-party analytics, advertising, or crash-reporting SDKs are included.</li>
+          <li>No cloud large language models (LLMs) or generative AI services are used.</li>
+        </ul>
+        <h2>2. Local-Only Storage</h2>
+        <p>All audio recordings, transcripts, timestamps, exported SRT/Markdown/TXT files, and search data remain strictly inside your device's local sandbox. Version 1.0 does not enable iCloud/CloudKit syncing. Files only leave the app when you explicitly export, share, or create a local backup.</p>
+        <h2>3. Permissions &amp; On-Device Speech Models</h2>
+        <ul>
+          <li><strong>Microphone</strong>: Used solely when you actively start recording a voice memo. Audio is processed and saved strictly on your device.</li>
+          <li><strong>Speech Recognition</strong>: Used solely to run Apple's iOS 26 on-device <code>SpeechAnalyzer</code> / <code>SpeechTranscriber</code> framework. When enabling a language for the first time, iOS downloads Apple's one-time on-device speech asset via <code>AssetInventory</code>; once installed, transcription runs 100% offline, including in Airplane Mode.</li>
+        </ul>
+        <h2>4. In-App Purchases</h2>
+        <p>The one-time Lifetime Pro unlock is processed and verified locally through Apple's StoreKit 2 framework. We never receive your payment details or Apple Account information.</p>
+        <h2>5. Your Control &amp; Contact</h2>
+        <p>You can delete any memo inside the app or uninstall the app at any time to permanently erase all local data. For privacy questions, contact <a href="mailto:hxperfect.star@gmail.com">hxperfect.star@gmail.com</a>.</p>
+      </article>
+
+      <article class="lang-section" id="lang-ja">
+        <span class="pill">100% オフライン · データ収集なし</span>
+        <h1>プライバシーポリシー</h1>
+        <p class="meta">対象アプリ：ActionMemo26（オフライン音声メモ） · 発効日：2026年12月19日</p>
+        <p>ActionMemo26 は、完全に端末内（オンデバイス）で動作するオフライン音声メモ・文字起こし・SRT字幕書き出しアプリです。開発者はバックエンドサーバーを一切運用しておらず、お客様の個人データを収集・保存・販売・第三者共有することはありません。</p>
+        <h2>1. 個人データを一切収集しません</h2>
+        <ul>
+          <li>アカウント登録やログインは不要で、氏名・メールアドレス・電話番号・広告識別子（IDFA）・位置情報などを一切収集しません。</li>
+          <li>第三者の解析・広告・クラッシュ追跡 SDK は一切含まれていません。</li>
+          <li>クラウド型生成 AI（LLM）サービスは一切使用しません。</li>
+        </ul>
+        <h2>2. 録音・文字起こしデータは端末内にのみ保存</h2>
+        <p>録音音声、文字起こしテキスト、タイムスタンプ、書き出した SRT / Markdown ファイルはすべて端末内のローカルサンドボックスにのみ保存されます。v1.0 では iCloud/CloudKit 同期を行わず、お客様が明示的に共有またはバックアップしたファイルのみがシステム共有シートへ渡されます。</p>
+        <h2>3. 権限と Apple オンデバイス音声モデル</h2>
+        <ul>
+          <li><strong>マイク</strong>：お客様が録音を開始したときのみ使用され、音声は端末外へ送信されません。</li>
+          <li><strong>音声認識</strong>：iOS 26 の端末内フレームワーク <code>SpeechAnalyzer</code> / <code>SpeechTranscriber</code> によるオフライン文字起こしにのみ使用します。初回言語利用時に Apple 公式の <code>AssetInventory</code> 経由で音声パックを一度ダウンロードすれば、以降は機内モードでも完全にオフライン動作します。</li>
+        </ul>
+        <h2>4. アプリ内課金</h2>
+        <p>買い切りプロ版の購入および復元は Apple 純正 StoreKit 2 により端末内で完結します。決済情報や Apple Account 情報に開発者がアクセスすることはありません。</p>
+        <h2>5. お問い合わせ</h2>
+        <p>アプリ内のメモ削除やアプリ削除によりローカルデータはいつでも完全に消去できます。お問い合わせ：<a href="mailto:hxperfect.star@gmail.com">hxperfect.star@gmail.com</a></p>
+      </article>
+    </main>
+
+    <footer>
+      <a href="./index.html">Home</a> · <a href="./support.html">Support</a> · <a href="mailto:hxperfect.star@gmail.com">hxperfect.star@gmail.com</a>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const supported = ["zh-Hans", "zh-Hant", "en", "ja"];
+      function detectLang() {
+        const q = new URLSearchParams(location.search).get("lang");
+        if (q && supported.includes(q)) return q;
+        const nav = (navigator.language || "en").toLowerCase();
+        if (nav.startsWith("ja")) return "ja";
+        if (nav.startsWith("zh-hant") || nav.startsWith("zh-tw") || nav.startsWith("zh-hk") || nav.startsWith("zh-mo")) return "zh-Hant";
+        if (nav.startsWith("zh")) return "zh-Hans";
+        return "en";
+      }
+      function setLang(lang) {
+        document.documentElement.lang = lang;
+        document.querySelectorAll(".lang-section").forEach(el => {
+          el.classList.toggle("active", el.id === "lang-" + lang);
+        });
+        document.querySelectorAll(".lang-btn").forEach(btn => {
+          btn.classList.toggle("active", btn.dataset.lang === lang);
+        });
+      }
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.addEventListener("click", () => setLang(btn.dataset.lang));
+      });
+      setLang(detectLang());
+    })();
+  </script>
+</body>
+</html>
